@@ -40,3 +40,16 @@ checkpoints/*
 !outputs/INITIALIZATION_REPORT.md
 !outputs/initialization_status.json
 !outputs/baseline_diagnostic_scores.csv
+
+# --- Unified repository hygiene (2026-12-26) ---
+/dashboard/
+paper_assets/
+ppt_export/
+*.bak
+*.bak-*
+*.bak.*
+*.tar.*
+*.mdb
+*.lmdb
+wandb/
+swanlog/
