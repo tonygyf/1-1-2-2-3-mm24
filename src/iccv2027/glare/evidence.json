@@ -1,0 +1,12 @@
+{
+  "key": "B-glare",
+  "title": "ExtremeOCR · 眩光数据及裁图",
+  "archive": "/home/gyf/research-audits/iccv2027-idea-20261202/experiments/results",
+  "runs": [
+    "rectified/glare-svtr",
+    "rectified/glare-smtr",
+    "rectified/glare-parseq",
+    "rectified/glare-context",
+    "rectified/zero-mask"
+  ]
+}
