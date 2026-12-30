@@ -53,3 +53,9 @@ ppt_export/
 *.lmdb
 wandb/
 swanlog/
+
+# Local credentials, environments and generated files
+.hf_token
+*.pem
+*.key
+.netrc
